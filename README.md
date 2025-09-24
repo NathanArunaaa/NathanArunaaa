@@ -23,11 +23,6 @@
   </a>
 </div>
 
-![image](https://github.com/NathanArunaaa/NathanArunaaa/assets/88948653/8a0949cb-3717-427d-8324-3b4e05ff2e7b)
-
-
-![347230242_224975040251229_6597159613211874859_n](https://github.com/NathanArunaaa/NathanArunaaa/assets/88948653/14587f69-13d7-4017-b0a8-a93d4320fdef)
-
 
 
 ###
